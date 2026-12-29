@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VisionInspect.App/VisionInspect.App.csproj" />
+    <Project Path="src/VisionInspect.Contracts/VisionInspect.Contracts.csproj" />
+    <Project Path="src/VisionInspect.Core/VisionInspect.Core.csproj" />
+    <Project Path="src/VisionInspect.Hardware/VisionInspect.Hardware.csproj" />
+    <Project Path="src/VisionInspect.Storage.SqlServer/VisionInspect.Storage.SqlServer.csproj" />
+    <Project Path="src/VisionInspect.Vision.Halcon/VisionInspect.Vision.Halcon.csproj" />
+  </Folder>
+</Solution>
